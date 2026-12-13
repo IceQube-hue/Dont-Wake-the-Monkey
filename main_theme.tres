@@ -1,0 +1,51 @@
+[gd_resource type="Theme" format=3 uid="uid://bmqpp1xe8oam"]
+
+[ext_resource type="FontFile" uid="uid://c8b5al2x5pyrt" path="res://fonts/BigScratchBrush-PVY9g.ttf" id="1_470mv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_470mv"]
+bg_color = Color(0.032899998, 0.15674499, 0.47, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+expand_margin_top = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1s85s"]
+bg_color = Color(0.032899998, 0.15674499, 0.47, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+expand_margin_top = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tlwt5"]
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2l2q"]
+bg_color = Color(0.10240001, 0.64, 0.20992003, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[resource]
+Button/font_sizes/font_size = 48
+Button/fonts/font = ExtResource("1_470mv")
+Button/styles/hover = SubResource("StyleBoxFlat_470mv")
+Button/styles/normal = SubResource("StyleBoxFlat_1s85s")
+HScrollBar/styles/grabber = SubResource("StyleBoxFlat_tlwt5")
+HScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_tlwt5")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_tlwt5")
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_outline_color = Color(1, 1, 1, 1)
+Label/constants/outline_size = 6
+Label/font_sizes/font_size = 32
+Label/fonts/font = ExtResource("1_470mv")
+ProgressBar/font_sizes/font_size = 32
+ProgressBar/fonts/font = ExtResource("1_470mv")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_a2l2q")
